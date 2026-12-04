@@ -1,0 +1,305 @@
+// All the text and links on the site live here, so editing the content
+// never means touching the layout components.
+
+export const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
+
+export const profile = {
+  name: "Magdy Mohamed El-Dsoky",
+  role: "Electrical & computer engineering student · Web developer · Motor drives & control",
+  location: "Menoufia, Egypt",
+  email: "youssifmohamed5590@gmail.com",
+  phone: "+20 106 867 4393",
+  phoneRaw: "+201068674393",
+  github: "https://github.com/Magdyeldsoky",
+  linkedin: "https://www.linkedin.com/in/magdy-mohamed-el-dsoky-302344304/",
+  cv: "cv/Magdy-Mohamed-El-Dsoky-CV.pdf",
+  availability: "Open to freelance work",
+  hero: {
+    eyebrow: "Menoufia, Egypt · Final year · Class of 2027",
+    statement:
+      "Final-year electrical and computer engineering student at Menoufia University. I build websites and web apps with React, and I work on the electrical side too: power electronics, motor drives, control, and building services drawings in AutoCAD.",
+  },
+};
+
+export const nav = [
+  { label: "Services", href: "#services" },
+  { label: "Projects", href: "#projects" },
+  { label: "Electrical", href: "#electrical" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const services = [
+  {
+    title: "Websites and web apps",
+    body: "Landing pages, dashboards and interactive interfaces built with React and Next.js. Responsive, quick on mobile data, and written so the code can be edited later.",
+    points: ["React, Next.js, Tailwind CSS", "Responsive layouts and forms", "Sliders, charts and animation"],
+  },
+  {
+    title: "Electrical design and drives",
+    body: "Power and lighting layouts, cable sizing and voltage drop, panel schedules and AutoCAD shop drawings, plus motor drive circuits from schematic to printed PCB.",
+    points: ["AutoCAD and Dialux", "Cable sizing and voltage drop", "Power electronics and motor drives"],
+  },
+  {
+    title: "Control and PLC",
+    body: "Classic control circuits and PLC ladder logic: interlocks, start and stop control, sensor logic, wired and tested on the bench.",
+    points: ["PLC ladder logic", "Interlock and control circuits", "Relay, contactor and sensor wiring"],
+  },
+];
+
+export const webProjects = [
+  {
+    title: "E-learning landing page",
+    kind: "Live site",
+    summary:
+      "Course landing page with a benefits section, a testimonials slider and an animated marquee.",
+    tech: ["React", "Vite"],
+    href: "https://magdyeldsoky.github.io/e-learning-web/",
+    action: "Open the site",
+  },
+  {
+    title: "Tutoring landing page",
+    kind: "Live site",
+    summary:
+      "Tutoring service page with Three.js visuals and a chart section for results.",
+    tech: ["React", "Vite", "Tailwind CSS", "Three.js", "Chart.js"],
+    href: "https://magdyeldsoky.github.io/study-web/",
+    action: "Open the site",
+  },
+  {
+    title: "JARVIS Goals",
+    kind: "Desktop app",
+    summary:
+      "A weekly goals tracker that runs as a desktop application, with its data stored in SQLite.",
+    tech: ["Electron", "React", "SQLite"],
+    href: "https://github.com/Magdyeldsoky/JARVIS-GOALS",
+    action: "Open the repository",
+  },
+  {
+    title: "Login page UI",
+    kind: "Interface",
+    summary: "A standalone login screen, built as a UI exercise.",
+    tech: ["React", "Vite", "Tailwind CSS"],
+    href: "https://magdyeldsoky.github.io/Login/",
+    action: "Open the page",
+  },
+];
+
+export const electricalProjects = [
+  {
+    title: "Three-phase induction motor speed control",
+    kind: "Graduation project · Excellent with honors",
+    summary:
+      "A power-electronics inverter drives a three-phase induction motor through a DC link. I designed the circuit and printed the PCB.",
+    tech: ["Power electronics", "Motor drives", "PCB design"],
+    href: "#graduation-project",
+    action: "Read the case study",
+  },
+  {
+    title: "PLC lab projects",
+    kind: "Coursework",
+    summary:
+      "An interlock system, an open and close control circuit, and ladder-logic programs, wired and tested in lab sessions.",
+    tech: ["PLC", "Ladder logic", "Classic control"],
+    href: "#certificates",
+    action: "See the training",
+  },
+  {
+    title: "Electrical design sheets",
+    kind: "Dar Al-Kahrbaa training",
+    summary:
+      "Lighting, power, HVAC wiring, data and telecom, and fire-alarm drawings for a building plan, drawn in AutoCAD.",
+    tech: ["AutoCAD", "Shop drawings", "Low current"],
+    href: "#design-samples",
+    action: "See the drawings",
+  },
+];
+
+export const graduationProject = {
+  title: "Variable Speed Drive System for Electric Vehicle Application",
+  meta: ["Graduation project", "Menoufia University", "Excellent grade with Honors"],
+  paragraphs: [
+    "A three-phase variable speed drive that runs an induction motor from a DC source. The inverter was modelled and verified in MATLAB/Simulink, then built as a real board and controlled by a microcontroller using constant V/f.",
+    "I designed the drive circuit and printed the PCB. At the project discussion I presented the inverter topology and the control system behind it.",
+    "The output frequency can be adjusted continuously in real time with a potentiometer. The waveform is a stepped, quasi-sinusoidal approximation, and the project report states this openly. Planned next steps are SVPWM and closed-loop field-oriented control.",
+  ],
+  steps: [
+    "Power stage: two-level, six-switch inverter with six IRFZ44N MOSFETs on a DC bus of up to about 40 to 48 V.",
+    "Gate drive: three IR2110 drivers with bootstrap, isolated from the controller by six 6N137 optocouplers.",
+    "Control: ATmega328P generating SPWM from a 64-point sine lookup table, constant V/f, 8 to 16 kHz switching.",
+    "Verification: Simulink model first, then a balanced resistive load, then a three-phase load, measured on an oscilloscope.",
+  ],
+  gallery: [
+    {
+      src: "images/ev-block.webp",
+      alt: "System block diagram: DC bus, inverter bridge and motor on the power path; microcontroller, optocouplers and gate drivers on the control path",
+      caption: "System block diagram: power path and isolated control path.",
+      wide: true,
+      ratio: "955 / 421",
+    },
+    {
+      src: "images/ev-schem.webp",
+      alt: "Schematic of the three-phase inverter with phase legs A, B and C",
+      caption: "Schematic of the inverter board: three phase legs, control supply, inputs and terminals.",
+      wide: true,
+      ratio: "955 / 701",
+    },
+    {
+      src: "images/defense-topology.webp",
+      alt: "Magdy presenting the inverter topology slide at the graduation project discussion",
+      caption: "Presenting the inverter topology at the project discussion.",
+      wide: false,
+    },
+    {
+      src: "images/oscilloscope.webp",
+      alt: "Oscilloscope screen showing the three-phase PWM output waveform",
+      caption: "Measured output on the oscilloscope (UNI-T UTD2025CL, 5 V/div, 10 ms/div).",
+      wide: false,
+    },
+    {
+      src: "images/board-project.webp",
+      alt: "The inverter board in a clear case, with heatsinked MOSFETs, gate drivers and terminals",
+      caption: "The finished inverter board in its case.",
+      wide: true,
+    },
+  ],
+};
+
+export const certificates = [
+  {
+    title: "Classic Control",
+    issuer: "HA Consulting Group",
+    dates: "28 Jun – 19 Jul 2025",
+    duration: "3 weeks",
+    grade: "Overall grade Excellent",
+    image: "images/cert-classic-control.webp",
+  },
+  {
+    title: "PLC Basic Programming",
+    issuer: "HA Consulting Group",
+    dates: "19 Jul – 9 Aug 2025",
+    duration: "3 weeks",
+    grade: "Overall grade Excellent",
+    image: "images/cert-plc-basic.webp",
+  },
+  {
+    title: "Electric Motor & Drive Programming",
+    issuer: "HA Consulting Group",
+    dates: "9 Aug – 23 Aug 2025",
+    duration: "2 weeks",
+    grade: "Overall grade Excellent",
+    image: "images/cert-motor-drive.webp",
+  },
+  {
+    title: "Training Diploma, first phase (Round 23)",
+    issuer: "Dar Al-Kahrbaa · Engineers Syndicate Alexandria",
+    dates: "22 Jun – 27 Sep 2026",
+    duration: "Certificate of appreciation",
+    grade: "ID T23N34",
+    image: "images/cert-dar-alkahrbaa.webp",
+  },
+];
+
+export const designSamples = [
+  { title: "Lighting layout", image: "images/acad-lighting.webp" },
+  { title: "Power layout", image: "images/acad-power.webp" },
+  { title: "HVAC wiring", image: "images/acad-hvac.webp" },
+  { title: "Data and telecom", image: "images/acad-data-telecom.webp" },
+  { title: "Fire alarm", image: "images/acad-fire-alarm.webp" },
+];
+
+export const designTools = [
+  "AutoCAD",
+  "Dialux",
+  "Cable sizing",
+  "Voltage drop",
+  "Panel scheduling",
+  "Low-current systems",
+];
+
+export const designNote =
+  "Drawn during the Dar Al-Kahrbaa training diploma with the Engineers Syndicate Alexandria committee: ELEC and LC design, shop drawings, method of statement and tendering for different electrical works.";
+
+export const skillGroups = [
+  {
+    group: "Web",
+    items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Three.js",
+      "Vite",
+      "Node.js",
+      "Git & GitHub",
+    ],
+  },
+  {
+    group: "Electrical design",
+    items: [
+      "AutoCAD",
+      "Dialux",
+      "Lighting design",
+      "Power distribution",
+      "HVAC wiring",
+      "Data and telecom",
+      "Fire alarm",
+      "Cable sizing",
+      "Voltage drop",
+      "Panel scheduling",
+    ],
+  },
+  {
+    group: "Power electronics and control",
+    items: [
+      "Three-phase inverters",
+      "Constant V/f control",
+      "SPWM",
+      "ATmega328P",
+      "Gate drivers",
+      "PCB design and printing",
+      "MATLAB / Simulink",
+      "Classic control",
+      "PLC ladder logic",
+    ],
+  },
+  {
+    group: "Around the work",
+    items: ["Linux", "Excel", "Word", "PowerPoint", "Presenting technical work"],
+  },
+];
+
+export const about = {
+  paragraphs: [
+    "I am Magdy, a final-year electrical and computer engineering student at Menoufia University, Faculty of Engineering in Shebin El-Kom. My work sits in two places: front-end development and electrical design.",
+    "On the web side I build interfaces with React, Next.js and Tailwind CSS. On the electrical side I trained in classic control, PLC programming and electric motor drives, and I design lighting, power and low-current systems in AutoCAD with cable sizing and voltage drop.",
+    "My graduation project is a variable speed drive for an electric vehicle application, built around a three-phase inverter whose circuit I designed and turned into a printed circuit board. I also enjoy presenting technical work to an audience, and I did that at the project discussion.",
+  ],
+  facts: [
+    { label: "University", value: "Menoufia University, Faculty of Engineering, Shebin El-Kom" },
+    { label: "Year", value: "Final year · graduating 2027" },
+    { label: "Based in", value: "Menoufia, Egypt" },
+    { label: "Languages", value: "Arabic (native), English (B1)" },
+    { label: "Working on", value: "Web apps, power electronics and drives, electrical design" },
+  ],
+};
+
+export const contact = {
+  lead: "Freelance web development and electrical design. Email is the fastest way to reach me.",
+  links: [
+    { label: "Email", value: profile.email, href: `mailto:${profile.email}`, icon: "mail" },
+    { label: "Phone", value: profile.phone, href: `tel:${profile.phoneRaw}`, icon: "phone" },
+    {
+      label: "WhatsApp",
+      value: profile.phone,
+      href: `https://wa.me/${profile.phoneRaw.replace("+", "")}`,
+      icon: "whatsapp",
+    },
+    { label: "LinkedIn", value: "in/magdy-mohamed-el-dsoky", href: profile.linkedin, icon: "linkedin" },
+    { label: "GitHub", value: "Magdyeldsoky", href: profile.github, icon: "github" },
+  ],
+};
