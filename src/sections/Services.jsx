@@ -4,7 +4,7 @@ import { Section, SectionHead, Reveal } from "@/components/ui";
 export default function Services() {
   return (
     <Section id="services">
-      <SectionHead index="01" label="Services" title="Web and electrical work, in one place" />
+      <SectionHead index="01" label="Services" title="Electrical and web work, in one place" />
       <div className="grid gap-px border border-line bg-line md:grid-cols-3">
         {services.map((s, i) => (
           <Reveal key={s.title} delay={i * 80} className="bg-surface p-6 sm:p-8">

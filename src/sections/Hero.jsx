@@ -19,7 +19,7 @@ export default function Hero() {
           </h1>
           <p className="mt-5 font-mono text-xs uppercase leading-relaxed tracking-widest text-accent sm:text-sm">
             Electrical &amp; computer engineering student
-            <br className="hidden sm:block" /> Web developer · Motor drives &amp; control
+            <br className="hidden sm:block" /> Motor drives &amp; control · Web developer
           </p>
           <p className="mt-6 max-w-xl leading-relaxed text-muted">{profile.hero.statement}</p>
           <div className="mt-8 flex flex-wrap gap-3">

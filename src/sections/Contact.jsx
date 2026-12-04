@@ -39,8 +39,8 @@ export default function Contact() {
   return (
     <Section id="contact">
       <SectionHead index="06" label="Contact" title="Open to freelance work" intro={contact.lead} />
-      <div className={`grid gap-8 ${formReady ? "lg:grid-cols-2" : ""}`}>
-        <Reveal>
+      <div className={`grid gap-8 ${formReady ? "lg:grid-cols-2" : "grid-cols-[minmax(0,1fr)]"}`}>
+        <Reveal className="min-w-0">
           <ul className="border-t border-line">
             {contact.links.map((l) => (
               <li key={l.label} className="border-b border-line">
@@ -58,7 +58,7 @@ export default function Contact() {
             <Icon name="download" className="h-4 w-4" /> Download CV
           </a>
         </Reveal>
-        {formReady && <Reveal><Form /></Reveal>}
+        {formReady && <Reveal className="min-w-0"><Form /></Reveal>}
       </div>
     </Section>
   );

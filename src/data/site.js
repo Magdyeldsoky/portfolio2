@@ -5,7 +5,7 @@ export const asset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/
 
 export const profile = {
   name: "Magdy Mohamed El-Dsoky",
-  role: "Electrical & computer engineering student · Web developer · Motor drives & control",
+  role: "Electrical & computer engineering student · Motor drives & control · Web developer",
   location: "Menoufia, Egypt",
   email: "youssifmohamed5590@gmail.com",
   phone: "+20 106 867 4393",
@@ -17,7 +17,7 @@ export const profile = {
   hero: {
     eyebrow: "Menoufia, Egypt · Final year · Class of 2027",
     statement:
-      "Final-year electrical and computer engineering student at Menoufia University. I build websites and web apps with React, and I work on the electrical side too: power electronics, motor drives, control, and building services drawings in AutoCAD.",
+      "Final-year electrical and computer engineering student at Menoufia University. My main work is electrical: power electronics, motor drives, control, and building services drawings in AutoCAD. I also build websites and web apps with React.",
   },
 };
 
@@ -32,11 +32,6 @@ export const nav = [
 
 export const services = [
   {
-    title: "Websites and web apps",
-    body: "Landing pages, dashboards and interactive interfaces built with React and Next.js. Responsive, quick on mobile data, and written so the code can be edited later.",
-    points: ["React, Next.js, Tailwind CSS", "Responsive layouts and forms", "Sliders, charts and animation"],
-  },
-  {
     title: "Electrical design and drives",
     body: "Power and lighting layouts, cable sizing and voltage drop, panel schedules and AutoCAD shop drawings, plus motor drive circuits from schematic to printed PCB.",
     points: ["AutoCAD and Dialux", "Cable sizing and voltage drop", "Power electronics and motor drives"],
@@ -45,6 +40,11 @@ export const services = [
     title: "Control and PLC",
     body: "Classic control circuits and PLC ladder logic: interlocks, start and stop control, sensor logic, wired and tested on the bench.",
     points: ["PLC ladder logic", "Interlock and control circuits", "Relay, contactor and sensor wiring"],
+  },
+  {
+    title: "Websites and web apps",
+    body: "Landing pages, dashboards and interactive interfaces built with React and Next.js. Responsive, quick on mobile data, and written so the code can be edited later.",
+    points: ["React, Next.js, Tailwind CSS", "Responsive layouts and forms", "Sliders, charts and animation"],
   },
 ];
 
@@ -223,22 +223,6 @@ export const designNote =
 
 export const skillGroups = [
   {
-    group: "Web",
-    items: [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Next.js",
-      "Tailwind CSS",
-      "Three.js",
-      "Vite",
-      "Node.js",
-      "Git & GitHub",
-    ],
-  },
-  {
     group: "Electrical design",
     items: [
       "AutoCAD",
@@ -268,15 +252,32 @@ export const skillGroups = [
     ],
   },
   {
+    group: "Web",
+    items: [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Next.js",
+      "Tailwind CSS",
+      "Three.js",
+      "Vite",
+      "Node.js",
+      "Git & GitHub",
+    ],
+  },
+  {
     group: "Around the work",
     items: ["Linux", "Excel", "Word", "PowerPoint", "Presenting technical work"],
   },
 ];
 
+
 export const about = {
   paragraphs: [
-    "I am Magdy, a final-year electrical and computer engineering student at Menoufia University, Faculty of Engineering in Shebin El-Kom. My work sits in two places: front-end development and electrical design.",
-    "On the web side I build interfaces with React, Next.js and Tailwind CSS. On the electrical side I trained in classic control, PLC programming and electric motor drives, and I design lighting, power and low-current systems in AutoCAD with cable sizing and voltage drop.",
+    "I am Magdy, a final-year electrical and computer engineering student at Menoufia University, Faculty of Engineering in Shebin El-Kom. My work sits in two places: electrical engineering and front-end development.",
+    "On the electrical side I trained in classic control, PLC programming and electric motor drives, and I design lighting, power and low-current systems in AutoCAD with cable sizing and voltage drop. On the web side I build interfaces with React, Next.js and Tailwind CSS.",
     "My graduation project is a variable speed drive for an electric vehicle application, built around a three-phase inverter whose circuit I designed and turned into a printed circuit board. I also enjoy presenting technical work to an audience, and I did that at the project discussion.",
   ],
   facts: [
@@ -284,12 +285,12 @@ export const about = {
     { label: "Year", value: "Final year · graduating 2027" },
     { label: "Based in", value: "Menoufia, Egypt" },
     { label: "Languages", value: "Arabic (native), English (B1)" },
-    { label: "Working on", value: "Web apps, power electronics and drives, electrical design" },
+    { label: "Working on", value: "Power electronics and drives, electrical design, web apps" },
   ],
 };
 
 export const contact = {
-  lead: "Freelance web development and electrical design. Email is the fastest way to reach me.",
+  lead: "Freelance electrical design and web development. Email is the fastest way to reach me.",
   links: [
     { label: "Email", value: profile.email, href: `mailto:${profile.email}`, icon: "mail" },
     { label: "Phone", value: profile.phone, href: `tel:${profile.phoneRaw}`, icon: "phone" },

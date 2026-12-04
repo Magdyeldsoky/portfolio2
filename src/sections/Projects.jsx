@@ -3,13 +3,13 @@ import { webProjects, electricalProjects, studyCase as sc, asset } from "@/data/
 import { Section, SectionHead, Reveal, Tag, Icon, Img } from "@/components/ui";
 
 export default function Projects() {
-  const [tab, setTab] = useState("web");
-  const list = tab === "web" ? webProjects : electricalProjects;
+  const [tab, setTab] = useState("electrical");
+  const list = tab === "electrical" ? electricalProjects : webProjects;
   return (
     <Section id="projects">
       <SectionHead index="02" label="Projects" title="Selected work" />
       <div role="tablist" className="mb-8 inline-flex border border-line-strong">
-        {[["web", "Web"], ["electrical", "Electrical"]].map(([k, l]) => (
+        {[["electrical", "Electrical"], ["web", "Web"]].map(([k, l]) => (
           <button key={k} role="tab" aria-selected={tab === k} onClick={() => setTab(k)}
             className={`px-6 py-2.5 font-mono text-xs uppercase tracking-widest transition-colors ${tab === k ? "bg-accent text-white" : "text-muted hover:text-accent"}`}>
             {l}
