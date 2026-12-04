@@ -59,10 +59,10 @@ export const webProjects = [
     action: "Open the site",
   },
   {
-    title: "Tutoring landing page",
-    kind: "Live site",
+    title: "Brain Buddy learning platform",
+    kind: "Live app, sign-in",
     summary:
-      "Tutoring service page with Three.js visuals and a chart section for results.",
+      "A learning platform with a student view and an instructor view. See the case study below.",
     tech: ["React", "Vite", "Tailwind CSS", "Three.js", "Chart.js"],
     href: "https://magdyeldsoky.github.io/study-web/",
     action: "Open the site",
@@ -302,4 +302,39 @@ export const contact = {
     { label: "LinkedIn", value: "in/magdy-mohamed-el-dsoky", href: profile.linkedin, icon: "linkedin" },
     { label: "GitHub", value: "Magdyeldsoky", href: profile.github, icon: "github" },
   ],
+};
+
+export const studyCase = {
+  title: "Brain Buddy learning platform",
+  intro:
+    "A web app for online courses with two sides: a student view for finding and taking courses, and an instructor view for managing content. It needs a sign-in, so this page shows it through a short screen recording and screenshots of both views.",
+  video: "media/study-student-tour.mp4",
+  poster: "images/study-poster.jpg",
+  href: "https://magdyeldsoky.github.io/study-web/",
+  student: {
+    label: "Student view",
+    points: [
+      "Home screen with a course search by name or code.",
+      "Available modules shown as cards with a category tag, unit and lesson counts and the instructor.",
+      "Course page with a lesson player, a course content list and a PDF resources button.",
+      "Study Matrix: a weekly activity chart and a badges panel.",
+    ],
+    shots: [
+      { src: "images/study-student-home.webp", alt: "Student home screen with the headline Ready for Impact and a course search bar", caption: "Student home and course search." },
+      { src: "images/study-student-modules.webp", alt: "Available modules as cards: Quantum Mechanics UI, React for Architects, Neural Networks 101", caption: "Available modules." },
+      { src: "images/study-student-course.webp", alt: "Course page with a video player and the course content list on the right", caption: "Course page with lesson player and content list." },
+    ],
+  },
+  instructor: {
+    label: "Instructor view",
+    points: [
+      "Control Center home with quick access to recently modified modules.",
+      "Content Lab for managing course content.",
+    ],
+    shots: [
+      { src: "images/study-instructor-home.webp", alt: "Instructor control center with the headline Teaching Matrix", caption: "Instructor control center." },
+      { src: "images/study-instructor-modules.webp", alt: "Instructor quick access cards for AI and ML, Physics and Security modules", caption: "Quick access to recent modules." },
+    ],
+  },
+  tech: ["React", "Vite", "Tailwind CSS", "Three.js", "Chart.js"],
 };

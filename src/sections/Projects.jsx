@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { webProjects, electricalProjects } from "@/data/site";
-import { Section, SectionHead, Reveal, Tag, Icon } from "@/components/ui";
+import { webProjects, electricalProjects, studyCase as sc, asset } from "@/data/site";
+import { Section, SectionHead, Reveal, Tag, Icon, Img } from "@/components/ui";
 
 export default function Projects() {
   const [tab, setTab] = useState("web");
@@ -33,6 +33,43 @@ export default function Projects() {
           );
         })}
       </div>
+      {tab === "web" && (
+        <div className="mt-16">
+          <p className="label mb-3">Case study</p>
+          <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">{sc.title}</h3>
+          <p className="mt-4 max-w-3xl leading-relaxed text-muted">{sc.intro}</p>
+          <div className="mt-8 border border-line bg-surface p-2">
+            <video className="w-full bg-black" controls muted loop playsInline preload="none" poster={asset(sc.poster)} aria-label="Screen recording of the student view">
+              <source src={asset(sc.video)} type="video/mp4" />
+            </video>
+            <p className="p-2 text-xs text-muted">Screen recording of the student view.</p>
+          </div>
+          <div className="mt-8 grid gap-8 lg:grid-cols-2">
+            {[sc.student, sc.instructor].map((v) => (
+              <div key={v.label}>
+                <p className="label mb-3 text-accent">{v.label}</p>
+                <ul className="mb-4 space-y-1.5 text-sm text-muted">
+                  {v.points.map((t) => <li key={t} className="flex gap-2"><span className="text-accent">+</span>{t}</li>)}
+                </ul>
+                <div className="grid gap-3">
+                  {v.shots.map((g) => (
+                    <figure key={g.src} className="border border-line bg-surface p-2">
+                      <Img src={g.src} alt={g.alt} className="w-full" />
+                      <figcaption className="mt-2 text-xs text-muted">{g.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-wrap items-center gap-2">
+            {sc.tech.map((t) => <Tag key={t}>{t}</Tag>)}
+            <a href={sc.href} target="_blank" rel="noopener noreferrer" className="ml-2 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-accent">
+              Open the live app (sign-in needed) <Icon name="arrow" className="h-4 w-4" />
+            </a>
+          </div>
+        </div>
+      )}
     </Section>
   );
 }
