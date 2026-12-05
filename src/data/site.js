@@ -77,6 +77,15 @@ export const webProjects = [
     action: "Open the repository",
   },
   {
+    title: "Wedding invitation website (sample)",
+    kind: "Live site",
+    summary:
+      "An Arabic, right-to-left wedding invitation: animated envelope intro, countdown, story timeline, event details and an RSVP form. Template with placeholder content.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    href: "https://magdyeldsoky.github.io/wedding-invitation-sample/",
+    action: "Open the site",
+  },
+  {
     title: "Login page UI",
     kind: "Interface",
     summary: "A standalone login screen, built as a UI exercise.",
