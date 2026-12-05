@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { graduationProject as gp, certificates, designSamples, designTools, designNote } from "@/data/site";
+import { graduationProject as gp, certificates, labWork, labNote, designSamples, designTools, designNote } from "@/data/site";
 import { Section, SectionHead, Reveal, Img, Tag, Lightbox } from "@/components/ui";
 
 export default function Electrical() {
@@ -48,6 +48,22 @@ export default function Electrical() {
                 <p className="mt-3 font-mono text-xs text-muted">{c.dates} · {c.duration}</p>
                 <p className="mt-1 font-mono text-xs text-accent">{c.grade}</p>
               </div>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+
+      <div id="lab-work" className="mb-20">
+        <p className="label mb-3">Bench and lab work</p>
+        <p className="mb-6 max-w-2xl text-sm leading-relaxed text-muted">{labNote}</p>
+        <div className="grid grid-cols-2 items-start gap-3 sm:gap-5 lg:grid-cols-3">
+          {labWork.map((w) => (
+            <Reveal key={w.image} className={`border border-line bg-surface p-2 ${w.span ? "col-span-2" : ""}`}>
+              <button onClick={() => setBox({ title: w.title, image: w.image })} className="block w-full" aria-label={`Enlarge ${w.title}`}>
+                <Img src={w.image} alt={w.title} className={`w-full object-cover ${w.span ? "aspect-[16/10]" : "aspect-[4/5]"}`} />
+              </button>
+              <p className="label mt-2 px-1">{w.title}</p>
+              <p className="px-1 pb-1 pt-1 text-xs leading-snug text-muted">{w.caption}</p>
             </Reveal>
           ))}
         </div>

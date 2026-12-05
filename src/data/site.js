@@ -228,6 +228,59 @@ export const certificates = [
   },
 ];
 
+export const labNote =
+  "Bench work from my PLC and classic control training: drives wired to motors and set from a potentiometer, contactor and relay panels, and ladder logic running on a real CPU next to a Factory I/O simulation.";
+
+export const labWork = [
+  {
+    image: "images/lab-atv-drive.webp",
+    title: "Schneider Altivar drive on a three-phase motor",
+    caption:
+      "Altivar drive fed to a three-phase motor, with the speed reference taken from a potentiometer wired to +10 V, AI and GND.",
+    span: true,
+  },
+  {
+    image: "images/lab-veichi-drive.webp",
+    title: "VEICHI inverter wiring",
+    caption: "Power and control terminals of a VEICHI inverter wired to the motor on the training board.",
+  },
+  {
+    image: "images/lab-plc-bench.webp",
+    title: "PLC with contactors and overloads",
+    caption: "A PLC output driving contactors and thermal overloads on the bench, wired and tested point by point.",
+  },
+  {
+    image: "images/lab-tia-ladder.webp",
+    title: "Ladder logic online in TIA Portal",
+    caption: "Ladder program monitored online in TIA Portal while the CPU runs the sequence.",
+  },
+  {
+    image: "images/lab-cc-panel-1.webp",
+    title: "Classic control panel: timers, contactors, relays",
+    caption: "On-delay and off-delay timers, contactors, relays and pushbuttons wired as a classic control circuit.",
+  },
+  {
+    image: "images/lab-cc-panel-2.webp",
+    title: "Classic control panel with the circuit drawn by hand",
+    caption: "The same kind of panel, with the control circuit drawn out beside the four pushbuttons before wiring.",
+  },
+  {
+    image: "images/lab-cc-panel-3.webp",
+    title: "Timer circuit on a classic control panel",
+    caption: "Star-delta style timing circuit built around a timer, contactors and indicator lamps.",
+  },
+  {
+    image: "images/lab-factoryio-color.webp",
+    title: "Factory I/O conveyor sorting with PLCSIM",
+    caption: "A conveyor line sorting boxes by colour in Factory I/O, driven by the simulated PLC.",
+  },
+  {
+    image: "images/lab-factoryio-sorting.webp",
+    title: "Factory I/O sorting line with robot and ramp",
+    caption: "The sorting line extended with a ramp and a robot arm, tested against the same ladder program.",
+  },
+];
+
 export const designSamples = [
   { title: "Lighting layout", image: "images/acad-lighting.webp" },
   { title: "Power layout", image: "images/acad-power.webp" },
