@@ -86,6 +86,24 @@ export const webProjects = [
     action: "Open the site",
   },
   {
+    title: "Between Us: question cards for two",
+    kind: "Live demo",
+    summary:
+      "A small couples app in Arabic: each person answers a card and the other answer stays hidden until both have answered. Flat paper style, mobile first, with a progress bar and a reveal step.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    href: "https://magdyeldsoky.github.io/couples-cards-sample/",
+    action: "Open the demo",
+  },
+  {
+    title: "Apology letter page (sample)",
+    kind: "Live site",
+    summary:
+      "A one-page letter in Arabic that opens on a locked heart and types itself out, with memory cards and a \"not yet\" button that slides away. Template with placeholder text.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    href: "https://magdyeldsoky.github.io/apology-letter-sample/",
+    action: "Open the site",
+  },
+  {
     title: "Login page UI",
     kind: "Interface",
     summary: "A standalone login screen, built as a UI exercise.",
