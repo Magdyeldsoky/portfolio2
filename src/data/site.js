@@ -111,6 +111,15 @@ export const webProjects = [
     href: "https://magdyeldsoky.github.io/Login/",
     action: "Open the page",
   },
+  {
+    title: "Creative Pharmacy landing page",
+    kind: "Under construction",
+    summary:
+      "A pharmacy landing page still being built. The hero and the page layout are in place; the rest of the sections are being added.",
+    tech: ["React", "Vite"],
+    href: "https://magdyeldsoky.github.io/pharmacy/",
+    action: "Preview the work in progress",
+  },
 ];
 
 export const electricalProjects = [
