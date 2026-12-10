@@ -33,8 +33,8 @@ export const nav = [
 export const services = [
   {
     title: "Electrical design and drives",
-    body: "Power and lighting layouts, cable sizing and voltage drop, panel schedules and AutoCAD shop drawings, plus motor drive circuits from schematic to printed PCB.",
-    points: ["AutoCAD and Dialux", "Cable sizing and voltage drop", "Power electronics and motor drives"],
+    body: "Power and lighting layouts, cable sizing and voltage drop, panel schedules and AutoCAD shop drawings, with low-current systems for data, telecom and fire alarm. On the electronics side, motor drive circuits and logic designs, from schematic to printed PCB.",
+    points: ["AutoCAD and Dialux", "Cable sizing and voltage drop", "Low-current systems", "Power electronics and motor drives"],
   },
   {
     title: "Control and PLC",
@@ -328,6 +328,7 @@ export const skillGroups = [
       "Lighting design",
       "Power distribution",
       "HVAC wiring",
+      "Low-current systems",
       "Data and telecom",
       "Fire alarm",
       "Cable sizing",
@@ -343,6 +344,7 @@ export const skillGroups = [
       "SPWM",
       "ATmega328P",
       "Gate drivers",
+      "Electronics and logic design",
       "PCB design and printing",
       "MATLAB / Simulink",
       "Classic control",
@@ -383,7 +385,7 @@ export const about = {
     { label: "Year", value: "Final year · graduating 2027" },
     { label: "Based in", value: "Menoufia, Egypt" },
     { label: "Languages", value: "Arabic (native), English (B1)" },
-    { label: "Working on", value: "Power electronics and drives, electrical design, web apps" },
+    { label: "Working on", value: "Power electronics and drives, electronics and logic design, electrical design and low-current systems, web apps" },
   ],
 };
 
