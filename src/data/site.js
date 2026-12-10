@@ -124,6 +124,15 @@ export const webProjects = [
 
 export const electricalProjects = [
   {
+    title: "Nine-cell Tic-Tac-Toe on logic chips",
+    kind: "Digital electronics · Tinkercad simulation",
+    summary:
+      "A nine-cell Tic-Tac-Toe board built from 74HC74 flip-flops and 74HC08 AND gates. Each cell is one 74HC74 chip: one flip-flop stores whether the square is taken and the other stores X or O. An AND gate ignores a press on a square that is already taken, and one shared turn bit alternates X and O on valid moves. Simulated and tested; there is no win or draw detector and no physical board yet.",
+    tech: ["74HC74 flip-flops", "74HC08 AND gates", "Tinkercad Circuits"],
+    href: "https://github.com/Magdyeldsoky/xo-9-cells",
+    action: "Open the repository",
+  },
+  {
     title: "Three-phase induction motor speed control",
     kind: "Graduation project · Excellent with honors",
     summary:
