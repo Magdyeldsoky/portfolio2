@@ -127,8 +127,22 @@ export const electricalProjects = [
     title: "Nine-cell Tic-Tac-Toe on logic chips",
     kind: "Digital electronics · Tinkercad simulation",
     summary:
-      "A nine-cell Tic-Tac-Toe board built from 74HC74 flip-flops and 74HC08 AND gates. Each cell is one 74HC74 chip: one flip-flop stores whether the square is taken and the other stores X or O. An AND gate ignores a press on a square that is already taken, and one shared turn bit alternates X and O on valid moves. Simulated and tested; there is no win or draw detector and no physical board yet.",
+      "A nine-cell Tic-Tac-Toe board built from 74HC74 flip-flops and 74HC08 AND gates. Each cell is one 74HC74: one flip-flop stores whether the square is taken, the other stores X or O. An AND gate ignores a press on a square that is already taken, one shared turn bit alternates X and O on valid moves, and diodes join the cell outputs onto the shared indicator lines. Simulated and tested; no win or draw detector and no physical board yet.",
     tech: ["74HC74 flip-flops", "74HC08 AND gates", "Tinkercad Circuits"],
+    image: "images/xo-circuit-overview.webp",
+    imageAlt:
+      "The nine-cell XO circuit in Tinkercad Circuits: nine pushbuttons, nine cell indicators, logic chips and diodes on the breadboard",
+    imageCaption: "The circuit in Tinkercad Circuits: nine buttons, nine indicators, logic chips and diodes.",
+    wide: true,
+    gallery: [
+      { title: "Schematic sheet 1", image: "images/xo-schematic-1.webp" },
+      { title: "Schematic sheet 2", image: "images/xo-schematic-2.webp" },
+      { title: "Schematic sheet 3", image: "images/xo-schematic-3.webp" },
+      { title: "Schematic sheet 4", image: "images/xo-schematic-4.webp" },
+      { title: "Schematic sheet 5", image: "images/xo-schematic-5.webp" },
+      { title: "Schematic sheet 6", image: "images/xo-schematic-6.webp" },
+      { title: "Schematic sheet 7", image: "images/xo-schematic-7.webp" },
+    ],
     href: "https://github.com/Magdyeldsoky/xo-9-cells",
     action: "Open the repository",
   },

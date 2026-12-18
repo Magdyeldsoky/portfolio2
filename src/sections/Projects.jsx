@@ -1,9 +1,10 @@
 import { useState } from "react";
 import { webProjects, electricalProjects, studyCase as sc, asset } from "@/data/site";
-import { Section, SectionHead, Reveal, Tag, Icon, Img } from "@/components/ui";
+import { Section, SectionHead, Reveal, Tag, Icon, Img, Lightbox } from "@/components/ui";
 
 export default function Projects() {
   const [tab, setTab] = useState("electrical");
+  const [box, setBox] = useState(null);
   const list = tab === "electrical" ? electricalProjects : webProjects;
   return (
     <Section id="projects">
@@ -19,8 +20,14 @@ export default function Projects() {
       <div className="grid gap-5 md:grid-cols-2">
         {list.map((p) => {
           const external = p.href.startsWith("http");
-          return (
-            <Reveal key={tab + p.title} className="flex flex-col border border-line bg-surface p-6 transition-colors hover:border-accent">
+          const shot = p.image ? (
+            <button onClick={() => setBox({ title: p.title, image: p.image })} className={`block w-full bg-white p-2 ${p.wide ? "border-b border-line md:border-b-0 md:border-r" : "border-b border-line"}`} aria-label={`Enlarge ${p.title}`}>
+              <Img src={p.image} alt={p.imageAlt || p.title} className="aspect-[16/10] w-full object-contain" />
+              {p.imageCaption && <span className="mt-2 block text-left text-xs leading-snug text-muted">{p.imageCaption}</span>}
+            </button>
+          ) : null;
+          const body = (
+            <div className="flex flex-1 flex-col p-6">
               <p className="label mb-3">{p.kind}</p>
               <h3 className="text-xl font-semibold tracking-tight">{p.title}</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">{p.summary}</p>
@@ -29,6 +36,33 @@ export default function Projects() {
                 className="mt-6 inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-accent">
                 {p.action} <Icon name="arrow" className="h-4 w-4" />
               </a>
+            </div>
+          );
+          return (
+            <Reveal key={tab + p.title} className={`flex flex-col border border-line bg-surface transition-colors hover:border-accent ${p.wide ? "md:col-span-2" : ""}`}>
+              {p.wide ? (
+                <div className="flex flex-col md:flex-row">
+                  <div className="md:w-1/2">{shot}</div>
+                  {body}
+                </div>
+              ) : (
+                <>
+                  {shot}
+                  {body}
+                </>
+              )}
+              {p.gallery && (
+                <div className="border-t border-line p-2">
+                  <p className="label px-1 pb-2">Schematic sheets</p>
+                  <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+                    {p.gallery.map((g) => (
+                      <button key={g.image} onClick={() => setBox(g)} className="block border border-line bg-white p-1" aria-label={`Enlarge ${g.title}`}>
+                        <Img src={g.image} alt={g.title} className="aspect-[16/10] w-full object-contain" />
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
             </Reveal>
           );
         })}
@@ -70,6 +104,7 @@ export default function Projects() {
           </div>
         </div>
       )}
+      <Lightbox item={box} onClose={() => setBox(null)} />
     </Section>
   );
 }
