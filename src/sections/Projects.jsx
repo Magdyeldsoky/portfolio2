@@ -39,7 +39,7 @@ export default function Projects() {
             </div>
           );
           return (
-            <Reveal key={tab + p.title} className={`flex flex-col border border-line bg-surface transition-colors hover:border-accent ${p.wide ? "md:col-span-2" : ""}`}>
+            <Reveal key={tab + p.title} className={`flex flex-col border border-line bg-surface transition-colors hover:border-accent ${p.wide ? "md:col-span-2" : ""} ${p.image ? "" : "self-start"}`}>
               {p.wide ? (
                 <div className="flex flex-col md:flex-row">
                   <div className="md:w-1/2">{shot}</div>

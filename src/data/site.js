@@ -57,6 +57,8 @@ export const webProjects = [
     tech: ["React", "Vite"],
     href: "https://magdyeldsoky.github.io/e-learning-web/",
     action: "Open the site",
+    image: "images/web-elearning-home.webp",
+    imageAlt: "Skillpath home page: the headline over a warm gradient, with the intro video below it",
   },
   {
     title: "Brain Buddy learning platform",
@@ -66,6 +68,8 @@ export const webProjects = [
     tech: ["React", "Vite", "Tailwind CSS", "Three.js", "Chart.js"],
     href: "https://magdyeldsoky.github.io/study-web/",
     action: "Open the site",
+    image: "images/web-study-login.webp",
+    imageAlt: "Brain Buddy sign-in screen: the Welcome Back card with identifier, account type and password fields",
   },
   {
     title: "JARVIS Goals",
@@ -84,6 +88,8 @@ export const webProjects = [
     tech: ["HTML", "CSS", "JavaScript"],
     href: "https://magdyeldsoky.github.io/wedding-invitation-sample/",
     action: "Open the site",
+    image: "images/web-wedding-open.webp",
+    imageAlt: "The opened wedding invitation: gold Arabic lettering over a dark patterned page, with the countdown and the RSVP button",
   },
   {
     title: "Between Us: question cards for two",
@@ -93,6 +99,8 @@ export const webProjects = [
     tech: ["HTML", "CSS", "JavaScript"],
     href: "https://magdyeldsoky.github.io/couples-cards-sample/",
     action: "Open the demo",
+    image: "images/web-couples-card.webp",
+    imageAlt: "A question card in the Between Us app: the question, the answer box and the send button under a progress bar",
   },
   {
     title: "Apology letter page (sample)",
@@ -102,6 +110,8 @@ export const webProjects = [
     tech: ["HTML", "CSS", "JavaScript"],
     href: "https://magdyeldsoky.github.io/apology-letter-sample/",
     action: "Open the site",
+    image: "images/web-apology-letter.webp",
+    imageAlt: "The opened apology letter: the typed letter on a paper card with a heart above it",
   },
   {
     title: "Login page UI",
@@ -110,6 +120,8 @@ export const webProjects = [
     tech: ["React", "Vite", "Tailwind CSS"],
     href: "https://magdyeldsoky.github.io/Login/",
     action: "Open the page",
+    image: "images/web-loginpage.webp",
+    imageAlt: "The login page: a split card with the purple sign-in panel on the left and the Create Account form on the right",
   },
   {
     title: "Creative Pharmacy storefront",
@@ -121,7 +133,6 @@ export const webProjects = [
     action: "Open the site",
     image: "images/pharmacy-home.webp",
     imageAlt: "Creative Pharmacy home page with the 3D still life of a bottle, a box, a blister strip and capsules",
-    wide: true,
   },
 ];
 
