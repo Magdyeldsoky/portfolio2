@@ -112,13 +112,16 @@ export const webProjects = [
     action: "Open the page",
   },
   {
-    title: "Creative Pharmacy landing page",
-    kind: "Under construction",
+    title: "Creative Pharmacy storefront",
+    kind: "Live site",
     summary:
-      "A pharmacy landing page still being built. The hero and the page layout are in place; the rest of the sections are being added.",
-    tech: ["React", "Vite"],
+      "A pharmacy storefront with a 29-product catalogue, search and category filters, a cart that adds delivery before you commit, and a dose calculator that takes its ranges from the medicine leaflet by weight and age. The hero is a 3D still life built in Three.js.",
+    tech: ["React", "Vite", "Tailwind CSS", "Three.js"],
     href: "https://magdyeldsoky.github.io/pharmacy/",
-    action: "Preview the work in progress",
+    action: "Open the site",
+    image: "images/pharmacy-home.webp",
+    imageAlt: "Creative Pharmacy home page with the 3D still life of a bottle, a box, a blister strip and capsules",
+    wide: true,
   },
 ];
 
